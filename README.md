@@ -1,5 +1,7 @@
 # Detecting Attack Stages in IoMT Traffic: Experiment Code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642805.svg)](https://doi.org/10.5281/zenodo.25642805)
+
 Code and results for the paper *Detecting Attack Stages in Cyberattacks within IoMT Environments* (A. Alotaibi and M. Alshammari, manuscript in preparation for *Electronics*, MDPI).
 
 The code trains five classifiers to recognize the attack stage of network flows in the public MedSec-25 dataset. It then analyzes the direction of the errors along the attack life cycle and tests how the results depend on oversampling, port features, and the train–test split.
@@ -42,4 +44,4 @@ Each result file holds the confusion matrices, so every metric in the paper can 
 
 ## License and citation
 
-The code is released under the MIT License. Please cite the archived version (see `CITATION.cff`) together with the paper.
+The code is released under the MIT License. Please cite the archived version, DOI [10.5281/zenodo.25642805](https://doi.org/10.5281/zenodo.25642805), together with the paper.
