@@ -1,0 +1,16 @@
+{
+  "title": "Detecting Attack Stages in IoMT Traffic: Experiment Code",
+  "description": "Code and results for the manuscript \"Detecting Attack Stages in Cyberattacks within IoMT Environments\" (A. Alotaibi and M. Alshammari). Five classifiers are trained to recognize the attack stage of network flows in the public MedSec-25 dataset. The experiments cover the direction of errors along the attack life cycle, oversampling, port features, five repeated random splits, a temporal split, and permutation importance. The confusion matrices of all experiments, the tables, and the figures are included. The dataset is not included; it is available on Kaggle under CC BY-SA 4.0.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Alshammari, Majid",
+      "affiliation": "Department of Information Technology, College of Computers and Information Technology, Taif University, Taif, Saudi Arabia",
+      "orcid": "0000-0003-4517-7232"
+    }
+  ],
+  "keywords": ["Internet of Medical Things", "intrusion detection", "attack stage classification", "class imbalance", "temporal validation", "MedSec-25"],
+  "access_right": "open",
+  "version": "1.0.0"
+}

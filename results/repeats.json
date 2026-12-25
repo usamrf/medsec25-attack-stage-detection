@@ -1,0 +1,1442 @@
+[
+ {
+  "setting": "no resampling",
+  "model": "Random Forest",
+  "fit_s": 15.598172282000178,
+  "predict_s": 0.27383684799997354,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2445,
+    7,
+    2,
+    8,
+    7
+   ],
+   [
+    20,
+    79882,
+    19,
+    267,
+    149
+   ],
+   [
+    3,
+    14,
+    20369,
+    25,
+    7
+   ],
+   [
+    14,
+    182,
+    23,
+    2238,
+    43
+   ],
+   [
+    13,
+    146,
+    14,
+    172,
+    4838
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Decision Tree",
+  "fit_s": 3.791105944000037,
+  "predict_s": 0.011254558000018733,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2424,
+    21,
+    2,
+    14,
+    8
+   ],
+   [
+    17,
+    79845,
+    19,
+    277,
+    179
+   ],
+   [
+    3,
+    15,
+    20353,
+    31,
+    16
+   ],
+   [
+    14,
+    224,
+    23,
+    2120,
+    119
+   ],
+   [
+    10,
+    161,
+    12,
+    103,
+    4897
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Random Forest",
+  "fit_s": 106.85764400900007,
+  "predict_s": 0.26074305900010586,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2448,
+    0,
+    3,
+    11,
+    7
+   ],
+   [
+    27,
+    79240,
+    17,
+    627,
+    426
+   ],
+   [
+    4,
+    6,
+    20361,
+    32,
+    15
+   ],
+   [
+    13,
+    40,
+    9,
+    2375,
+    63
+   ],
+   [
+    14,
+    22,
+    11,
+    207,
+    4929
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Decision Tree",
+  "fit_s": 23.7388551680001,
+  "predict_s": 0.014404903000013292,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2433,
+    11,
+    2,
+    15,
+    8
+   ],
+   [
+    21,
+    79392,
+    34,
+    568,
+    322
+   ],
+   [
+    4,
+    15,
+    20358,
+    21,
+    20
+   ],
+   [
+    13,
+    136,
+    14,
+    2216,
+    121
+   ],
+   [
+    12,
+    86,
+    19,
+    200,
+    4866
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Random Forest",
+  "fit_s": 17.796715446999997,
+  "predict_s": 0.23346869900001366,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2428,
+    23,
+    2,
+    8,
+    8
+   ],
+   [
+    16,
+    79927,
+    17,
+    234,
+    143
+   ],
+   [
+    2,
+    12,
+    20376,
+    24,
+    4
+   ],
+   [
+    11,
+    193,
+    17,
+    2250,
+    29
+   ],
+   [
+    9,
+    135,
+    16,
+    158,
+    4865
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Decision Tree",
+  "fit_s": 3.04603775999999,
+  "predict_s": 0.010749634000148944,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2412,
+    31,
+    1,
+    11,
+    14
+   ],
+   [
+    11,
+    79893,
+    23,
+    243,
+    167
+   ],
+   [
+    2,
+    14,
+    20369,
+    18,
+    15
+   ],
+   [
+    8,
+    220,
+    19,
+    2153,
+    100
+   ],
+   [
+    10,
+    142,
+    17,
+    102,
+    4912
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Random Forest",
+  "fit_s": 91.10287118699989,
+  "predict_s": 0.19361403000016253,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2444,
+    7,
+    2,
+    7,
+    9
+   ],
+   [
+    13,
+    79281,
+    24,
+    585,
+    434
+   ],
+   [
+    5,
+    7,
+    20364,
+    26,
+    16
+   ],
+   [
+    8,
+    47,
+    10,
+    2381,
+    54
+   ],
+   [
+    3,
+    33,
+    12,
+    163,
+    4972
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Decision Tree",
+  "fit_s": 22.492149778999874,
+  "predict_s": 0.015908010999964972,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2432,
+    11,
+    4,
+    10,
+    12
+   ],
+   [
+    14,
+    79473,
+    18,
+    509,
+    323
+   ],
+   [
+    5,
+    14,
+    20348,
+    29,
+    22
+   ],
+   [
+    7,
+    129,
+    19,
+    2233,
+    112
+   ],
+   [
+    7,
+    85,
+    15,
+    156,
+    4920
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Random Forest",
+  "fit_s": 15.907641875999843,
+  "predict_s": 0.1838464429999931,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2447,
+    12,
+    5,
+    1,
+    4
+   ],
+   [
+    27,
+    79921,
+    15,
+    208,
+    166
+   ],
+   [
+    8,
+    15,
+    20373,
+    17,
+    5
+   ],
+   [
+    12,
+    198,
+    22,
+    2226,
+    42
+   ],
+   [
+    10,
+    149,
+    11,
+    171,
+    4842
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Decision Tree",
+  "fit_s": 3.26847027000008,
+  "predict_s": 0.011971528000003673,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2425,
+    20,
+    5,
+    10,
+    9
+   ],
+   [
+    21,
+    79873,
+    16,
+    249,
+    178
+   ],
+   [
+    6,
+    21,
+    20358,
+    20,
+    13
+   ],
+   [
+    12,
+    219,
+    31,
+    2132,
+    106
+   ],
+   [
+    9,
+    166,
+    14,
+    107,
+    4887
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Random Forest",
+  "fit_s": 90.74811250100015,
+  "predict_s": 0.3102296029999252,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2437,
+    2,
+    5,
+    11,
+    14
+   ],
+   [
+    26,
+    79320,
+    14,
+    555,
+    422
+   ],
+   [
+    5,
+    5,
+    20371,
+    22,
+    15
+   ],
+   [
+    8,
+    45,
+    13,
+    2375,
+    59
+   ],
+   [
+    9,
+    39,
+    9,
+    183,
+    4943
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Decision Tree",
+  "fit_s": 22.77024141700008,
+  "predict_s": 0.01202991800005293,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2425,
+    8,
+    7,
+    14,
+    15
+   ],
+   [
+    28,
+    79495,
+    17,
+    488,
+    309
+   ],
+   [
+    6,
+    12,
+    20359,
+    28,
+    13
+   ],
+   [
+    8,
+    126,
+    28,
+    2232,
+    106
+   ],
+   [
+    8,
+    106,
+    13,
+    175,
+    4881
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Random Forest",
+  "fit_s": 17.934035111999947,
+  "predict_s": 0.2507921599999463,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2448,
+    12,
+    0,
+    3,
+    6
+   ],
+   [
+    20,
+    79890,
+    12,
+    253,
+    162
+   ],
+   [
+    1,
+    15,
+    20374,
+    20,
+    8
+   ],
+   [
+    15,
+    196,
+    25,
+    2225,
+    39
+   ],
+   [
+    12,
+    147,
+    11,
+    162,
+    4851
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Decision Tree",
+  "fit_s": 3.0679715950000173,
+  "predict_s": 0.009538593999877776,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2438,
+    17,
+    1,
+    6,
+    7
+   ],
+   [
+    17,
+    79856,
+    21,
+    269,
+    174
+   ],
+   [
+    2,
+    25,
+    20360,
+    22,
+    9
+   ],
+   [
+    18,
+    208,
+    27,
+    2148,
+    99
+   ],
+   [
+    6,
+    148,
+    20,
+    102,
+    4907
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Random Forest",
+  "fit_s": 156.39850635400012,
+  "predict_s": 0.5453628919999574,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2442,
+    4,
+    1,
+    13,
+    9
+   ],
+   [
+    22,
+    79221,
+    18,
+    613,
+    463
+   ],
+   [
+    0,
+    9,
+    20369,
+    27,
+    13
+   ],
+   [
+    12,
+    47,
+    17,
+    2358,
+    66
+   ],
+   [
+    5,
+    29,
+    11,
+    177,
+    4961
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Decision Tree",
+  "fit_s": 22.23162092000007,
+  "predict_s": 0.01335132799999883,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2426,
+    12,
+    3,
+    18,
+    10
+   ],
+   [
+    23,
+    79420,
+    22,
+    521,
+    351
+   ],
+   [
+    2,
+    12,
+    20353,
+    27,
+    24
+   ],
+   [
+    10,
+    129,
+    18,
+    2224,
+    119
+   ],
+   [
+    5,
+    87,
+    14,
+    146,
+    4931
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Random Forest",
+  "fit_s": 30.301626580999937,
+  "predict_s": 0.5167263150001418,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2443,
+    17,
+    5,
+    2,
+    2
+   ],
+   [
+    15,
+    79934,
+    24,
+    210,
+    154
+   ],
+   [
+    1,
+    9,
+    20380,
+    24,
+    4
+   ],
+   [
+    11,
+    185,
+    19,
+    2249,
+    36
+   ],
+   [
+    9,
+    187,
+    9,
+    165,
+    4813
+   ]
+  ]
+ },
+ {
+  "setting": "no resampling",
+  "model": "Decision Tree",
+  "fit_s": 3.3629091439997865,
+  "predict_s": 0.010729857000114862,
+  "n_train": 443627,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "Pkt Len Mean",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max",
+   "Idle Min"
+  ],
+  "confusion_matrix": [
+   [
+    2425,
+    21,
+    5,
+    14,
+    4
+   ],
+   [
+    13,
+    79877,
+    27,
+    265,
+    155
+   ],
+   [
+    1,
+    10,
+    20376,
+    17,
+    14
+   ],
+   [
+    14,
+    251,
+    27,
+    2113,
+    95
+   ],
+   [
+    12,
+    174,
+    6,
+    105,
+    4886
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Random Forest",
+  "fit_s": 166.47227605800026,
+  "predict_s": 0.43746604999978445,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2441,
+    7,
+    8,
+    9,
+    4
+   ],
+   [
+    18,
+    79327,
+    26,
+    558,
+    408
+   ],
+   [
+    2,
+    6,
+    20372,
+    23,
+    15
+   ],
+   [
+    9,
+    51,
+    15,
+    2368,
+    57
+   ],
+   [
+    8,
+    42,
+    10,
+    178,
+    4945
+   ]
+  ]
+ },
+ {
+  "setting": "SMOTE",
+  "model": "Decision Tree",
+  "fit_s": 19.737893778999933,
+  "predict_s": 0.01043185300022742,
+  "n_train": 1606730,
+  "iterations": null,
+  "features": [
+   "Src Port",
+   "Dst Port",
+   "Flow Duration",
+   "TotLen Bwd Pkts",
+   "Flow IAT Mean",
+   "Flow IAT Std",
+   "Flow IAT Max",
+   "Flow IAT Min",
+   "Fwd IAT Tot",
+   "Bwd IAT Mean",
+   "Bwd IAT Std",
+   "Bwd IAT Max",
+   "Bwd PSH Flags",
+   "Fwd Header Len",
+   "Bwd Header Len",
+   "FIN Flag Cnt",
+   "SYN Flag Cnt",
+   "RST Flag Cnt",
+   "PSH Flag Cnt",
+   "ACK Flag Cnt",
+   "Down/Up Ratio",
+   "Subflow Bwd Byts",
+   "Init Bwd Win Byts",
+   "Idle Mean",
+   "Idle Max"
+  ],
+  "confusion_matrix": [
+   [
+    2436,
+    8,
+    8,
+    12,
+    5
+   ],
+   [
+    14,
+    79448,
+    29,
+    523,
+    323
+   ],
+   [
+    2,
+    13,
+    20365,
+    24,
+    14
+   ],
+   [
+    8,
+    114,
+    26,
+    2252,
+    100
+   ],
+   [
+    9,
+    96,
+    12,
+    159,
+    4907
+   ]
+  ]
+ }
+]
